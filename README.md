@@ -7,14 +7,10 @@ Materia: Lenguajes de Programación | Periodo: 2026-1 | Estado: Completado
 - [Raúl Alejandro Garay Vinueza](https://github.com/raulgaray26)
 
 ## Capturas de Pantalla (Demo)
-![Vista Principal](/docs/screenshots/vista_principal.png)
-![Consultas](/docs/screenshots/consultas_disponibles_1.png)
-![Consultas](/docs/screenshots/consultas_disponibles_2.png)
-![Listado](/docs/screenshots/listado_personajes.png)
-![Regla](/docs/screenshots/regla_nueva_1.png)
-![Regla](/docs/screenshots/regla_nueva_2.png)
-![Regla](/docs/screenshots/regla_nueva_3.png)
-![Regla](/docs/screenshots/regla_nueva_4.png)
+![Vista Principal](/docs/screenshots/Inicio.png)
+![Listado](/docs/screenshots/Menu_Desplegable.png)
+![Regla](/docs/screenshots/Ejecucion_1.png)
+![Regla](/docs/screenshots/Ejecucion_2.png)
 
 ## Funcionalidad
 
