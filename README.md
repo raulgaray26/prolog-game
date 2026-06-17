@@ -53,8 +53,8 @@ Abre `http://localhost:8000` en el navegador.
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 8 |
-| Issues/PRs fusionados | 3 / 5 |
+| Commits totales | 16 |
+| Issues/PRs fusionados | 4 |
 | Cobertura de pruebas | N/A |
 | Última actualización | 2026-06-12 |
 
